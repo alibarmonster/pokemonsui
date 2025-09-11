@@ -31,7 +31,7 @@ const Header = () => {
             <li className=''>
               <a
                 href='#'
-                className={`no-underline font-medium py-2 relative transition-all duration-300 ease-in-out group ${
+                className={`no-underline font-medium py-2 relative transition-all duration-300 ease-in-out group font-mono ${
                   isDarkMode ? 'text-gray-300 hover:text-white' : 'text-gray-600 hover:text-gray-800'
                 }`}>
                 About
@@ -41,7 +41,7 @@ const Header = () => {
             <li className='relative'>
               <a
                 href='#'
-                className={`no-underline font-medium py-2 relative transition-all duration-300 ease-in-out group ${
+                className={`no-underline font-medium py-2 relative transition-all duration-300 ease-in-out group font-mono ${
                   isDarkMode ? 'text-gray-300 hover:text-white' : 'text-gray-600 hover:text-gray-800'
                 }`}>
                 About
