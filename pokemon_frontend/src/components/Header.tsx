@@ -34,17 +34,29 @@ const Header = () => {
                 className={`no-underline font-medium py-2 relative transition-all duration-300 ease-in-out group font-mono ${
                   isDarkMode ? 'text-gray-300 hover:text-white' : 'text-gray-600 hover:text-gray-800'
                 }`}>
-                About
+                Home
                 <span className='absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-500 to-purple-600 transition-all duration-300 group-hover:w-full'></span>
               </a>
             </li>
-            <li className='relative'>
+
+            <li className=''>
               <a
                 href='#'
                 className={`no-underline font-medium py-2 relative transition-all duration-300 ease-in-out group font-mono ${
                   isDarkMode ? 'text-gray-300 hover:text-white' : 'text-gray-600 hover:text-gray-800'
                 }`}>
-                About
+                Marketplace
+                <span className='absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-500 to-purple-600 transition-all duration-300 group-hover:w-full'></span>
+              </a>
+            </li>
+
+            <li className=''>
+              <a
+                href='#'
+                className={`no-underline font-medium py-2 relative transition-all duration-300 ease-in-out group font-mono ${
+                  isDarkMode ? 'text-gray-300 hover:text-white' : 'text-gray-600 hover:text-gray-800'
+                }`}>
+                Guild
                 <span className='absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-500 to-purple-600 transition-all duration-300 group-hover:w-full'></span>
               </a>
             </li>
