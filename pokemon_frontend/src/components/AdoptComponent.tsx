@@ -2,8 +2,6 @@
 
 import { useState } from 'react';
 import UseMutateAdoptAndChoosePokemon from '../hooks/UseMutateAdoptAndChoosePokemon';
-import { Toaster, toast } from 'sonner';
-
 const POKEMON_OPTIONS = [
   { type: 0, name: 'Charmander', emoji: '🔥', color: 'from-red-400 to-orange-500' },
   { type: 1, name: 'Bulbasaur', emoji: '🌱', color: 'from-green-400 to-emerald-500' },
