@@ -41,9 +41,9 @@ export enum PokemonType {
   ELECTRIC = 3,
 }
 
-export const POKEMON_TYPES = {
-  [PokemonType.FIRE]: 'Charmander',
-  [PokemonType.GRASS]: 'Bulbasaur',
-  [PokemonType.WATER]: 'Squirtle',
-  [PokemonType.ELECTRIC]: 'Pikachu',
-};
+export enum PokemonUrlImage {
+  FIRE_URL = 'https://gold-official-mink-628.mypinata.cloud/ipfs/bafybeifobah6os7iaonhlahmehelvariyzb46byyf6ovykibqxqqk3fm4y/Gemini_Generated_Image_wix7e0wix7e0wix7.png',
+  GRASS_URL = 'https://gold-official-mink-628.mypinata.cloud/ipfs/bafybeifobah6os7iaonhlahmehelvariyzb46byyf6ovykibqxqqk3fm4y/Gemini_Generated_Image_wix7dywix7dywix7.png',
+  WATER_URL = 'https://gold-official-mink-628.mypinata.cloud/ipfs/bafybeifobah6os7iaonhlahmehelvariyzb46byyf6ovykibqxqqk3fm4y/Gemini_Generated_Image_wix7dzwix7dzwix7.png',
+  ELECTRIC_URL = 'https://gold-official-mink-628.mypinata.cloud/ipfs/bafybeifobah6os7iaonhlahmehelvariyzb46byyf6ovykibqxqqk3fm4y/Gemini_Generated_Image_wix7e1wix7e1wix7.png',
+}
