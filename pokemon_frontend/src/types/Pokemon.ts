@@ -33,3 +33,17 @@ export type StarterRegistry = {
     };
   };
 };
+
+export enum PokemonType {
+  FIRE = 0,
+  GRASS = 1,
+  WATER = 2,
+  ELECTRIC = 3,
+}
+
+export const POKEMON_TYPES = {
+  [PokemonType.FIRE]: 'Charmander',
+  [PokemonType.GRASS]: 'Bulbasaur',
+  [PokemonType.WATER]: 'Squirtle',
+  [PokemonType.ELECTRIC]: 'Pikachu',
+};
